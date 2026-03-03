@@ -1,0 +1,12 @@
+# Copy this file to servers.yaml and update the connection details.
+sql_servers:
+  - name: "Sample SQL01"
+    connection_string: "Driver={ODBC Driver 18 for SQL Server};Server=YOUR-SERVER;Database=msdb;Trusted_Connection=yes;Encrypt=yes;TrustServerCertificate=yes;"
+    poll_enabled: true
+    timezone: null
+    max_jobs: null
+  - name: "Sample SQL02"
+    connection_string: "Driver={ODBC Driver 17 for SQL Server};Server=tcp:yourserver.database.windows.net,1433;Database=msdb;Uid=svc_user;Pwd=SUPER_SECRET;Encrypt=yes;TrustServerCertificate=no;"
+    poll_enabled: true
+    timezone: "America/New_York"
+    max_jobs: 25
